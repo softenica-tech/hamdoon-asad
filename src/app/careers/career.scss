@@ -1,0 +1,478 @@
+@import '../../style/variables.scss';
+
+.career-banner-main{
+    margin-top: -88px;
+}
+.career-banner{
+    position: relative; 
+    height: 600px; 
+    // -webkit-mask: url("/assets/images/banner-border.png") center / cover no-repeat;
+    background: url("/assets/images/banner-border.png") top / cover no-repeat; 
+
+    @media (max-width: $bp-xl) { 
+        height: 550px;  
+    }
+    @media (max-width: $bp-lg) { 
+        height: 450px;
+    }
+    @media (max-width: $bp-sm) { 
+        height: 350px;
+    }
+}
+.career-banner-image{
+    border-radius: 50px;
+    margin-top: 10px;
+}   
+.career-banner-text{
+    display: flex;
+    flex-direction: column;    
+    justify-content: center;    
+    height: 100%;
+    position: relative;
+    z-index: 2;
+    .container{
+        padding: 100px 20px 20px;
+    }
+}
+
+// Build Future 
+.build-future-main{
+    gap: 20px;
+    justify-content: space-between;
+    align-items: center;
+}
+.build-future-image{
+    width: 57%;  
+    min-height: 482px;
+    position: relative;
+    display: block; 
+    /* SVG mask */
+    overflow: hidden; 
+    -webkit-mask: url("/assets/images/future-mask.svg") center / cover no-repeat;
+    mask: url("/assets/images/future-mask.svg") center / cover no-repeat; 
+
+        img{
+            transform: scale(1); 
+            transition: 0.5s ease;
+        }
+
+    &:hover img{ 
+        transform: scale(0.99);
+    }
+    @media (max-width: $bp-xl) {
+        width: 55%;
+        min-height: 370px;
+    }
+    @media (max-width: $bp-lg) { 
+        min-height: 280px;
+    }
+    @media (max-width: $bp-md) {
+        width: 100%; 
+        min-height: auto;
+        margin-top: 15px;
+    }
+} 
+.build-future-content{
+    width: 41%;
+
+    @media (max-width: $bp-md) {
+        width: 500px;
+        margin: 0 auto;  
+        order: -1;
+        text-align: center;
+    }
+}
+
+// Why Work With Us
+.why-work-cards{
+    gap: 42px;
+    margin-top: 60px;
+
+    @media (max-width: $bp-xl) {
+        gap: 30px; 
+    }
+    @media (max-width: $bp-lg) {
+        gap: 42px; 
+    }
+    @media (max-width: $bp-md) { 
+        margin-top: 40px;
+        gap: 30px; 
+    }
+    @media (max-width: $bp-sm) {  
+        gap: 0; 
+    }
+}
+.why-work-card{
+    width: 31%;
+    @media (max-width: $bp-xl) {
+        width: 43%;
+    }
+    @media (max-width: $bp-md) { 
+        width: 47%;
+    }
+    @media (max-width: $bp-sm) {  
+        width: 100%; 
+        margin-bottom: 30px;
+
+        &:last-child{
+            margin-bottom: 0;
+        }
+    }
+}
+.why-work-card-content{
+    background-image: url('/assets/images/why-word-curve.svg');
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-size: cover; 
+    box-shadow: 24px 36px 60px 0px rgba(0,0,0,0.08);
+    -webkit-box-shadow: 24px 36px 60px 0px rgba(0,0,0,0.08);
+    -moz-box-shadow: 24px 36px 60px 0px rgba(0,0,0,0.08);
+    border-radius: 20px;
+    padding: 70px 60px 10px 60px;
+    transition: 0.5s ease;
+
+    @media (max-width: $bp-xl) {
+        padding: 70px 30px 10px; 
+        min-height: 210px;
+    }
+    @media (max-width: $bp-lg) {
+      min-height: auto; 
+    }
+    @media (max-width: $bp-xl) {
+        padding: 70px 20px 10px;  
+    }
+
+    h4{
+        font-family: oswald, sans-serif;
+        font-weight: 600;
+        font-size: 20px;
+        text-transform: capitalize;
+        color: $text-color;
+        margin-bottom: 15px;
+        letter-spacing: 0.4px;
+        line-height: 1.25;
+
+        @media (max-width: $bp-xl) {
+            font-size: 18px;
+        }
+    }
+
+    &:hover{
+        box-shadow: 0 40px 40px rgba(0,0,0,0.25);
+    }
+}
+.why-work-icon{
+    position: relative;
+    top: 35px;
+    height: 60px;
+
+    @media (max-width: $bp-xl) {
+       height: 50px; 
+       width: 50px;
+    }
+}
+
+// How to apply 
+.how-apply-cards{
+    gap: 42px;
+    margin-top: 60px;
+
+    @media (max-width: $bp-xl) {
+        gap: 32px;
+    }
+    @media (max-width: $bp-lg) {
+        gap: 25px;
+    }
+    @media (max-width: $bp-md) {
+        gap: 2%;
+    }
+    @media (max-width: $bp-sm) {
+        gap: 0;
+        margin-top: 30px;
+    }
+}
+.how-apply-card{
+    display: flex;
+    flex-flow: column wrap;
+    // justify-content: center;
+    align-items: center;
+    width: 31%;
+    min-height: 250px;
+    box-shadow: 24px 36px 80px 0px rgba(0,0,0,0.06);
+    -webkit-box-shadow: 24px 36px 80px 0px rgba(0,0,0,0.06);
+    -moz-box-shadow: 24px 36px 80px 0px rgba(0,0,0,0.06);
+    border-radius: 20px;
+    padding: 35px 35px;
+    transition: 0.5s ease;
+
+    @media (max-width: $bp-xl) { 
+        padding: 25px 24px 25px;
+        min-height: auto;  
+    }
+    @media (max-width: $bp-md) {
+       width: 500px;
+       padding: 30px 30px; 
+       margin-bottom: 30px;
+       margin-left: auto;
+       margin-right: auto;
+
+       &:last-child{
+        margin-bottom: 0;
+       }
+    }
+    @media (max-width: $bp-sm) {
+       width: 100%; 
+
+       
+    }
+
+    svg{
+        margin-bottom: 25px;
+    }
+    h4{
+        font-family: oswald, sans-serif;
+        font-size: 24px;
+        font-weight: 400;
+        color: $text-color;
+        margin-bottom: 20px;
+        text-transform: uppercase;
+    }
+    p{ 
+        margin-bottom: 0;
+
+        @media (max-width: $bp-lg) {
+            overflow-wrap: anywhere;
+        }
+        @media (max-width: $bp-md) {
+            ofont-size: 14px;
+        }
+
+        a{
+            color: $primary-color;
+        }
+    }
+
+    &:hover{
+        box-shadow: 24px 26px 80px 0px rgba(0,0,0,0.20);
+        -webkit-box-shadow: 24px 26px 80px 0px rgba(0,0,0,0.20);
+        -moz-box-shadow: 24px 26px 80px 0px rgba(0,0,0,0.20);
+    }
+}
+
+// CV FOrm 
+.resume-form{
+    gap: 2%;
+    margin-top: 60px;
+
+    @media (max-width: $bp-sm) {
+        gap: 0;
+        margin-top: 30px;
+    }
+
+    .form-group{
+        width: 49%;
+        position: relative;
+
+        @media (max-width: $bp-sm) {
+            width: 100%;
+        }
+    }
+    textarea.form-control{
+        min-height: 200px; 
+    }
+    .custom-file-upload{
+        width: 100%;
+        min-height: 200px;
+        display: flex;
+        flex-flow: column wrap;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid $primary-color;
+        border-radius: 4px;
+        color: #878787;
+        span{
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            color: $text-color;
+            font-weight: 500;
+        }
+    }
+    input[type="file"]{
+        display: none;
+    }
+}
+.cv-label{ 
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: $text-color;
+    font-weight: 500; 
+}
+.file-uploader{
+    .file-upload-wrapper{
+        height: 200px;
+        width: 100%;
+        align-self: center;
+        display: flex;
+        flex-flow: column wrap;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid $primary-color;
+        border-radius: 4px;
+        color: #878787;
+
+        .text-center{
+            line-height: 1.8;
+        }
+    }
+}
+.choose-file{
+    transition: 0.5s ease;
+    cursor: pointer;
+    &:hover{
+        color: $primary-color;
+        text-decoration: underline;
+    }
+}
+.file-name{
+    margin-top: 10px;
+    font-size: 14px;
+    p{
+        margin-bottom: 10px;
+    }
+
+    svg{
+        margin-right: 5px;
+    }
+}
+.close{
+    position: absolute;
+    right: 0;
+    cursor: pointer;
+    transition: 0.5s ease;
+    border: 1px solid $text-color;
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 17px;
+    height: 17px;
+    font-size: 14px; 
+    line-height: 1.5;
+
+    &:hover{
+        color: $primary-color; 
+    }
+}
+.progress {
+  width: 100%;
+  height: 10px;
+  background: #e5e7eb;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(
+    90deg,   
+    #4ade80,  /* medium */
+    #22c55e   /* dark green */
+    );
+  border-radius: inherit;
+  transition: width 0.4s ease;
+}
+
+.error-message{
+    display: inline-block;
+    color: red;
+    font-size: 14px;
+    margin: 3px 0 10px;
+}
+// WorkForce 
+.join-workforce-main{
+    width: 99%;  
+    // height: 499px; 
+    aspect-ratio: 1440 / 500;
+    position: relative;
+    display: block; 
+    background: #000000;
+    color: #fff;
+    /* SVG mask */
+    // overflow: hidden; 
+    -webkit-mask: url("/assets/images/workforce-black-mask.svg") center / cover no-repeat;
+    mask: url("/assets/images/workforce-black-mask.svg") center / cover no-repeat; 
+    border-radius: 25px;
+
+    @media (max-width: $bp-xl) {
+        aspect-ratio: auto;
+        height: 499px;
+    }
+
+    @media (max-width: $bp-md) {
+        max-width: 500px;
+        height: auto;
+        margin: 0 auto 40px;
+        mask-image: none;
+        border-radius: 20px;
+    }
+
+    .container{
+        height: 100%;
+    }
+}
+.join-workforce-left{
+    width: 45%;
+    height: 100%;
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: center;
+    padding-right: 20px;
+
+    @media (max-width: $bp-md) {
+        width: 100%; 
+        margin-bottom: 0;
+        padding: 50px 15px;
+    }
+
+    h3{
+        color: #fff;
+    }
+    .btn-primary{
+        width: 225px;
+        color: #fff;
+    }
+}
+.join-workforce-right{
+    width: 55%;  
+    aspect-ratio: 800 / 500;
+    // height: 500px; 
+    position: absolute;
+    right: 0;
+    top: 0;
+    z-index: 2;
+    display: block;  
+    /* SVG mask */
+    // overflow: hidden; 
+    -webkit-mask: url("/assets/images/workforce-right-mask.svg") center / cover no-repeat;
+    mask: url("/assets/images/workforce-right-mask.svg") center / cover no-repeat; 
+    border-radius: 25px;
+
+    @media (max-width: $bp-xl) {
+        aspect-ratio: auto;
+        height: 499px;
+    }
+
+    @media (max-width: $bp-md) { 
+        height: 350px;
+        width: 100%; 
+        position: relative;
+    }
+    @media (max-width: $bp-sm) {
+        height: 300px; 
+    }
+
+}
+
